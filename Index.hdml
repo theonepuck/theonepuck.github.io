@@ -1,0 +1,42 @@
+<DOCTYPE html>
+<html Lang="en">
+<head>
+  <meta charset"UTF-8">
+  <meta name="viewport" content="width=device-width, intial-scale=1.0">
+  <title>Cameron Felsenfeld - Welcome</title>
+
+
+  <style>
+    body {
+      background-color: #f5f5f5
+      font-family: Arial, Helvetic, sans-erif;
+      text-align: center;
+      margin-top: 15%;
+      color: #333
+   }
+  h1 {
+        color: #0078d7
+        font-size: 2.5em:
+      }
+
+  h2 {
+    color: #555
+    font-weight: normal:
+    }
+  P {
+    font-size: 1.1em;
+    color: #666:
+    }
+
+  </style>
+</head>
+<body>
+      <!-- Main content of the webpage -->
+      <h1>Hello, welcome to my website!<h1> <!--Main greeting -->
+      <h2>I'm Cameron Felsenfeld</h2> <!-- Your name -->
+      <p>Thanks for visiting. Stay tuned for more updates!</p> <!-- Ashort message to visitoers --->
+</body>
+</html>
+  
+    
+  
